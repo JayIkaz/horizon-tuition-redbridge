@@ -1,0 +1,61 @@
+# Checks every pull request and every push to main. On main, once the checks
+# pass, tags and publishes any version in CHANGELOG.md that has no tag yet.
+# GitHub Pages deploys main on its own; this workflow does not deploy.
+# Rules: docs/release-standard.md.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # Never cancel main: it may be publishing a release.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Version and changelog
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: python3 scripts/release.py check "$BASE"
+      - name: Links and CNAME
+        run: python3 scripts/check-links.py
+
+  release:
+    name: Release
+    needs: checks
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Tag and publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/release.py pending > pending.txt
+          while read -r version commit; do
+            python3 scripts/release.py notes "$version" > notes.md
+            gh release create "v$version" --target "$commit" \
+              --title "Version $version" --notes-file notes.md --latest < /dev/null
+          done < pending.txt
