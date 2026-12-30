@@ -7,6 +7,12 @@ are generated from this file.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-30
+
+### Fixed
+- Sending the form on the Enquire Now page now shows a confirmation. Before, the
+  empty form came back, as if nothing had been sent.
+
 ## [1.0.1] - 2026-12-30
 
 ### Fixed
@@ -29,6 +35,7 @@ are generated from this file.
 - Releases are numbered from here on. Earlier changes were uploaded directly
   through the GitHub web UI and have no pull request history.
 
-[Unreleased]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/JayIkaz/horizon-tuition-redbridge/releases/tag/v1.0.0

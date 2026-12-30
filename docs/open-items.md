@@ -41,12 +41,6 @@ ships. Last reviewed 2026-12-30.
   the data, how long the centre itself keeps it, or the right to complain to the
   ICO. The centre has to decide the first two.
 
-## Registration page
-- **No confirmation after sending.** The form returns to `/registration/?sent=1`,
-  but `assets/script.js` looks for `contact-form-wrap` and this page uses
-  `reg-form-wrap`. Parents see the empty form again and may send it twice. The
-  contact page works.
-
 ## Hosting
 - **Old Vercel project.** `horizon-tuition-redbridge` in the Aukizan team is
   still there. It has no custom domain and last deployed in September 2026. The
