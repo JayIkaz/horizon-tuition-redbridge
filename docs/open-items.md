@@ -41,9 +41,3 @@ ships. Last reviewed 2026-12-30.
   The terms page requires parents to share medical information but does not ask
   for explicit consent to use it. Check how the centre records this.
 - **Legal review.** The policy has not been checked by a lawyer.
-
-## Hosting
-- **Old Vercel project.** `horizon-tuition-redbridge` in the Aukizan team is
-  still there. It has no custom domain and last deployed in September 2026. The
-  live site is on GitHub Pages and does not use it. The owner needs to delete it
-  in the Vercel dashboard.
