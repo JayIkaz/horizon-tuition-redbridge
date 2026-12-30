@@ -7,6 +7,19 @@ are generated from this file.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-30
+
+### Added
+- The privacy policy now gives the legal reason for each use of personal data,
+  how long it is kept, and how to complain to us or to the Information
+  Commissioner's Office.
+
+### Changed
+- The tick box on the enquiry forms now asks for consent to use health and
+  additional needs information, which is what consent is needed for.
+- The privacy policy now says enquiries are deleted after 12 months, including
+  the copy held by Web3Forms.
+
 ## [1.0.2] - 2026-12-30
 
 ### Fixed
@@ -35,7 +48,8 @@ are generated from this file.
 - Releases are numbered from here on. Earlier changes were uploaded directly
   through the GitHub web UI and have no pull request history.
 
-[Unreleased]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.2...v1.1.0
 [1.0.2]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/JayIkaz/horizon-tuition-redbridge/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/JayIkaz/horizon-tuition-redbridge/releases/tag/v1.0.0
