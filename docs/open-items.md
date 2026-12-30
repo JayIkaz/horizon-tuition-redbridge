@@ -34,15 +34,10 @@ ships. Last reviewed 2026-12-30.
 - **Web3Forms transfer paperwork.** Web3Forms is run from India. Its agreement
   (https://web3forms.com/dpa) says the UK transfer addendum has to be completed
   separately. Confirm whether this has been done.
-- **Web3Forms retention.** The default is three years, and it can be shortened
-  for each form. Choose a period, set it in the dashboard, and update the
-  privacy policy if it changes.
-- **Gaps in the privacy policy.** It does not give the lawful basis for using
-  the data, how long the centre itself keeps it, or the right to complain to the
-  ICO. The centre has to decide the first two.
-
-## Hosting
-- **Old Vercel project.** `horizon-tuition-redbridge` in the Aukizan team is
-  still there. It has no custom domain and last deployed in September 2026. The
-  live site is on GitHub Pages and does not use it. The owner needs to delete it
-  in the Vercel dashboard.
+- **Keeping to the retention periods.** The policy promises 12 months for
+  enquiries that go nowhere and six years for tuition records. Nothing on the
+  site enforces this. The centre has to delete its own emails and records.
+- **Consent for health information at enrolment.** The enquiry forms ask for it.
+  The terms page requires parents to share medical information but does not ask
+  for explicit consent to use it. Check how the centre records this.
+- **Legal review.** The policy has not been checked by a lawyer.
