@@ -41,6 +41,17 @@ ships. Last reviewed 2026-12-30.
   the data, how long the centre itself keeps it, or the right to complain to the
   ICO. The centre has to decide the first two.
 
+## Alerts
+- **What is watched.** The monitor in the AI-Watch repository checks every 10
+  minutes that the home page loads, that the enquiry and registration pages
+  still hold their forms, and that Web3Forms answers. It emails the site's
+  developer when one fails
+  (https://github.com/JayIkaz/AI-Watch/blob/master/docs/monitoring.md).
+- **Not watched: whether an enquiry reaches the centre.** If Web3Forms accepts
+  an enquiry and the email is lost or lands in spam, nobody is told. Ask the
+  centre to send itself a test enquiry each month, or to say when none has come
+  for a week.
+
 ## Hosting
 - **Old Vercel project.** `horizon-tuition-redbridge` in the Aukizan team is
   still there. It has no custom domain and last deployed in September 2026. The
